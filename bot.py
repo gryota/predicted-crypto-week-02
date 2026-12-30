@@ -140,7 +140,7 @@ def place_order(state: dict, slug: str, delta_w: float, equity: float) -> dict:
         "asset_class": "crypto",
         "side": "buy" if delta_w > 0 else "sell",
         "type": "market",
-        "time_in_force": "ioc",
+        "time_in_force": "gtc",
         "notional": f"{notional:.2f}",
     }
     save_state(state)  # counter is spent even if the venue refuses
